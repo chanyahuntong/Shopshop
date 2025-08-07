@@ -7,7 +7,10 @@ public class ShoppingCart {
     private PricingService pricingService;
     private ProductCatalog productCatalog;
     // Rep Invariant (RI)
-    // ArrayList
+    // - ArrayList is not null and cartItems must be unique.
+    //
+    // Abstraction Function (AF):
+    //  - AF(cartItems) = A shopping cart containing items, each represented by a CartItem.
     /*
      * ตรวจสอบ Rep Invariant เป็นจริงไหม
      */
@@ -77,5 +80,6 @@ public class ShoppingCart {
         cartItems.clear();
         checkRep();
     }
+
 
 }
